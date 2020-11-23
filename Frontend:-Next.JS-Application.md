@@ -1,1 +1,2 @@
-explain the front-end app
+- serving a placeholder Next.JS application
+- will develop the front-end of this application later
