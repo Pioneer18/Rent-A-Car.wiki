@@ -1,0 +1,3 @@
+- MongoDB Atlas (official cloud database)
+- Mongoose ODM
+- Redis
