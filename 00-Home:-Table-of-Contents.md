@@ -1,12 +1,12 @@
 # Rent-A-Car Wiki Table of Contents
 - [**Application Architecture**](https://github.com/Pioneer18/Rent-A-Car/wiki/Application-Architecture): Description of the application's design philosophy
-- [**APIs Used in the Application**](https://github.com/Pioneer18/Rent-A-Car/wiki/02-APIs-used-in-the-Application):
-- [**Application Route Map**](https://github.com/Pioneer18/Rent-A-Car/wiki/03-Application-Route-Map):
-- [**Security & Authentication**](https://github.com/Pioneer18/Rent-A-Car/wiki/04-Security-&-Authentication):
-- [**Validation**](https://github.com/Pioneer18/Rent-A-Car/wiki/05-Validation):
-- [**Database & Caching**](https://github.com/Pioneer18/Rent-A-Car/wiki/06-Database-&-Caching):
-- [**Testing**](https://github.com/Pioneer18/Rent-A-Car/wiki/07-Testing):
-- [**Frontend: NextJS Application**](https://github.com/Pioneer18/Rent-A-Car/wiki/08-Frontend:-Next.JS-Application):
-- [**Deployment**](https://github.com/Pioneer18/Rent-A-Car/wiki/09-Deployment):
-- [**Dependencies**](https://github.com/Pioneer18/Rent-A-Car/wiki/10-Dependencies):
-- [**Summary of Skills Demonstrated**](https://github.com/Pioneer18/Rent-A-Car/wiki/11-Summary-of-Skills-Demonstrated):
+- [**APIs Used in the Application**](https://github.com/Pioneer18/Rent-A-Car/wiki/02-APIs-used-in-the-Application): HERE Developer Geocoder & AWS-SDK
+- [**Application Route Map**](https://github.com/Pioneer18/Rent-A-Car/wiki/03-Application-Route-Map): A reference to each endpoint in the application
+- [**Security & Authentication**](https://github.com/Pioneer18/Rent-A-Car/wiki/04-Security-&-Authentication): Description of application security and user authentication
+- [**Validation**](https://github.com/Pioneer18/Rent-A-Car/wiki/05-Validation): Description of validation techniques in the application
+- [**Database & Caching**](https://github.com/Pioneer18/Rent-A-Car/wiki/06-Database-&-Caching): Description of application storage
+- [**Testing**](https://github.com/Pioneer18/Rent-A-Car/wiki/07-Testing): Description of the application unit and e2e testing
+- [**Frontend: NextJS Application**](https://github.com/Pioneer18/Rent-A-Car/wiki/08-Frontend:-Next.JS-Application): Description of the application frontend
+- [**Deployment**](https://github.com/Pioneer18/Rent-A-Car/wiki/09-Deployment): Description of the application Docker and GCP Deployment
+- [**Dependencies**](https://github.com/Pioneer18/Rent-A-Car/wiki/10-Dependencies): Application dependencies
+- [**Summary of Skills Demonstrated**](https://github.com/Pioneer18/Rent-A-Car/wiki/11-Summary-of-Skills-Demonstrated): Description of the skills this application is intended to demonstrate
