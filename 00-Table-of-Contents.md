@@ -10,4 +10,7 @@
 - [**Deployment**](https://github.com/Pioneer18/Rent-A-Car/wiki/09-Deployment): Description of the application Docker and GCP Deployment
 - [**Dependencies**](https://github.com/Pioneer18/Rent-A-Car/wiki/10-Dependencies): Application dependencies
 - [**Summary of Skills Demonstrated**](https://github.com/Pioneer18/Rent-A-Car/wiki/11-Summary-of-Skills-Demonstrated): Description of the skills this application is intended to demonstrate
-- [**Application Appendix**](): Detailed documentation of each request handler in the application; blueprints to the app
+- [**Appendix: Auth Module**](): Detailed documentation on each Auth request-handler and its dependencies
+- [**Appendix: User Module**](): Detailed documentation on each User request-handler and its dependencies
+- [**Appendix: Rental Module**](): Detailed documentation on each Rental request-handler and its dependencies
+- [**Appendix: Images Module**](): Detailed documentation on each Images request-handler and its dependencies
