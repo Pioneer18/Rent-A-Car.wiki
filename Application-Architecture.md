@@ -1,5 +1,5 @@
 # Design Philosophy:
-This application was designed with SOLID principles to keep it easy to adjust, extend, test, and scale. It was built with [**NestJS**](https://docs.nestjs.com/),"an out-of-the-box application architecture which allows developers and teams to create highly testable, scalable, loosely coupled, and easily maintainable applications. The architecture is heavily inspired by Angular".
+This application was designed with SOLID principles to keep it easy to adjust, extend, test, and scale. It was built with [**NestJS**](https://docs.nestjs.com/), an out-of-the-box application architecture which allows developers and teams to create highly testable, scalable, loosely coupled, and easily maintainable applications. The architecture is heavily inspired by Angular".
 
 - [**Modules**](https://docs.nestjs.com/modules#modules): Modular injection based design
 - [**TypeScript**](https://www.typescriptlang.org/): Type system and OOP with classes
