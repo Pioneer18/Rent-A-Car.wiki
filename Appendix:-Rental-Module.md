@@ -1,4 +1,7 @@
-- @Post(rental): create a new rental vheicle listing
+## Create Rental - @Post(rental)
+- **Pipes**
+- **Utilities**
+- **handler**
 - @Get(rental): search for rentals near a specified location (the user's location)
 - @Post(edit-price): edit the rental's pricing
 - @Post(edit-details): edit the details of the rental; e.g. # of seats, color, etc.
