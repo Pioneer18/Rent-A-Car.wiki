@@ -1,0 +1,7 @@
+- @Post(upload-vehicle-images): upload a single or multiple photos for a vehcile
+- @Post(upload-profile-images): upload a single or multiple profile photos
+- @Post(find-all-vehicle-images): find all images of a vehicle from the database
+- @Post(find-vehicle-image): find a specific image of a vehicle from the database
+- @Post(find-profile-images): find all profile images of a user from the database
+- @Post(find-profile-image): find a specific profile image of a user from the database
+- @Post(delete-images): delete selected image(s)
