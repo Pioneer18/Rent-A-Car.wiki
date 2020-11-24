@@ -1,6 +1,6 @@
 # APIs Used in the App
 
-## AWS SDK S3 Service
+## [AWS SDK S3 Service](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html)
 The *aws-sdk* s3 service enables an application to connect to an S3 bucket and perform actions on its Objects.
 - Upload a single or multiple image files to an S3 bucket
 - Delete a single or multiple image files from S3 bucket
