@@ -1,11 +1,12 @@
 # APIs Used in the App
 
-## AWS S3
-- Upload a single or multiple image files to S3 bucket
+## AWS SDK S3 Service
+The *aws-sdk* s3 service enables an application to connect to an S3 bucket and perform actions on its Objects.
+- Upload a single or multiple image files to an S3 bucket
 - Delete a single or multiple image files from S3 bucket
-- download url is saved when images are uploaded to AWS
+- Each image's download URL is stored in a MongoDB Atlas cluster
 
-## Geo Coder Api
+## HERE Developer Geocoding & Search
 - Obtain geocoordinates for addresses
 - Obtain addresses or administrative areas for locations
 - Obtain geocoordinates for known landmarks
