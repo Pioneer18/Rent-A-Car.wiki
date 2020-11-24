@@ -6,5 +6,5 @@ The *aws-sdk* s3 service enables an application to connect to an S3 bucket and p
 - Delete a single or multiple image files from S3 bucket
 - Each image's download URL is stored in a MongoDB Atlas cluster
 
-## [HERE Developer Geocoder API](https://developer.here.com/documentation/geocoder/dev_guide/topics/what-is.html)
+## [HERE Geocoding & Search API v7](https://developer.here.com/documentation/geocoder/dev_guide/topics/what-is.html)
 - *Forward Geocoding* addresses into GeoJSON objects with geographic coordinates for geospatial queries 
