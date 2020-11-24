@@ -1,15 +1,14 @@
-## NestJS Features Used in the App
-- Modular injection based design
-- TypeScript
-- Custom providers: datbase, logging interceptor, http error filter, error filter
-- Custom Configuration Module: group related settings
-- Error Handling and Http Filters
+# Design Philosophy:
+This application was designed with SOLID principles to keep it easy to adjust, extend, test, and scale. It was built with [**NestJS**](https://docs.nestjs.com/),"an out-of-the-box application architecture which allows developers and teams to create highly testable, scalable, loosely coupled, and easily maintainable applications. The architecture is heavily inspired by Angular".
+
+- [**Modules**](https://docs.nestjs.com/modules#modules):Modular injection based design
+- [**TypeScript**](https://www.typescriptlang.org/): Type system and OOP with classes
+- [**Providers**](https://docs.nestjs.com/providers): e.g. database connection provider, logging interceptor provider, etc.
+- [**Configuration**](https://docs.nestjs.com/techniques/configuration): nested configuration objects for grouping related configuration settings; e.g. database config, API config, etc.
+- [**Exception Filters**](https://docs.nestjs.com/exception-filters#exception-filters): Error Handling and Http Exception Filters
 - Pipes: transorm request data before handler
 - Guards: Authorization of JWT
 - Middleware: processing request and data
 - CacheManager: built in cache manager
 - ServeStaticModule: server a front-end application
-- Testing: Jest e2e and unit testing*
-
-## Why NestJS
-NestJS is "A progressive Node.js framework for building efficient, reliable and scalable server-side applications." - nestjs.com
+- Testing: Jest e2e and unit testing
