@@ -27,11 +27,10 @@
 
 <font size=3>To upload images to the new rental you've just created, select the **List Your Rentals** request to find your rental's **_id**. Copy the **_id** of the rental you would like to upload images to, and paste it into the **Upload Rental Images**'s **rentalId** param, as seen below. Then, in the body tab of the **Upload Rental Images** request, select the images you wish to upload from your computer's local file system. </font> 
 
+<font size=3>Next switch to the body of the **Upload Rental Images** request and choose images from your local pc, which is also shown below, then select **Send** to upload your images. The images are stored in a public **AWS S3 Bucket** in a directory with your account email, the link returned in the response is the download link for the Bucket.</font>
+
 <img src="https://drive.google.com/uc?export=view&id=1tYF1grDx2454Bq1zSaDPghctN8n0EvLb" alt="Upload Rental Images Gif" >
 
-<font size=3>Next switch to the body of the **Upload Rental Images** request and choose images from your local pc as shown below, then select **Send** to upload your images. The images are stored in a public **AWS S3 Bucket** in a directory with your account email, the link returned in the response is the download link for the Bucket.</font>
-
-<img src="https://drive.google.com/uc?export=view&id=1tYF1grDx2454Bq1zSaDPghctN8n0EvLb" alt="" >
 
 ## **Search For Rental Listings in Different Cities**
 
