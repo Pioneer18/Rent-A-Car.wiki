@@ -14,7 +14,7 @@
 <img src="https://drive.google.com/uc?export=view&id=1p8oGVy38OqYgKJ6x4VoE1eu6UwN_w5nM" alt="Login Success" width="450" height="180">
 
 ## **Create a New Rental Listing**
-<font size=3>Now that you are logged in, create a new rental listing at your home address or any address of your choice. You may use the example rental JSON object already in the request, one of the rental examples from [here](), or rewrite the rental data yourself.</font>
+<font size=3>Now that you are logged in, create a new rental listing at your home address or any address of your choice. You may use the example rental JSON object already in the request, one of the rental examples from [here](https://docs.google.com/document/d/1XW2QRbaRE_R-hT5j9yBDL02L5sjfkddYAuj8uFiqf3Y/edit?usp=sharing), or rewrite the rental data yourself.</font>
 
 <img src="https://drive.google.com/uc?export=view&id=1yjWM6KbWoGuE84uVJkqri3onSlb4KH0S" alt="Create a Rental Gif">
 
