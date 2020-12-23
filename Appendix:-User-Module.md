@@ -1,4 +1,0 @@
-- @Post(create-user): create a new user account
-- @Pot(update-user): update user info; e.g. email, username
-- @Post(find-user): find a user in the database by email
-- @Post(delete-profile): delete a user profile
