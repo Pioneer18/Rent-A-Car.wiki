@@ -17,14 +17,14 @@
 - ***@Post(edit-price)***: Edit the **_id** selected rental's pricing
 - ***@Post(edit-details)***: Edit the details of the **_id** selected rental; e.g. # of seats, color, etc.
 ### Unavailability: Schedule periods of unavailable time for your rental
-- ***@Post(schedule-unavailability)***: Set a period of pickup unavailability for the rental; e.g. [Start] 2021 April 1, 11:30 - [End] 20201 June 15, 18:00
-- ***@Post(update-unavailability)***: edit the unavailability of the vehicle
-- ***@Post(remove-unavailability)***: remove scheduled unavailability from a listed rental vehicle
-### Images: upload images to AWS S3 Bucket
-- ***@Post(upload-vehicle-images)***: upload a single or multiple photos for a vehicle
-- ***@Post(upload-profile-images)***: upload a single or multiple profile photos
-- ***@Post(find-all-vehicle-images)***: find all images of a vehicle from the database
-- ***@Post(find-vehicle-image)***: find a specific image of a vehicle from the database
-- ***@Post(find-profile-images)***: find all profile images of a user from the database
-- ***@Post(find-profile-image)***: find a specific profile image of a user from the database
-- ***@Post(delete-images)***: delete selected image(s)
+- ***@Post(schedule-unavailability)***: Set a period of pickup unavailability for the rental; e.g. [Start] 2021 April 1, 11:30 - [End] 2021 June 15, 18:00
+- ***@Post(update-unavailability)***: Edit the unavailability of the vehicle
+- ***@Post(remove-unavailability)***: Remove scheduled unavailability from a listed rental vehicle
+### Images: Upload images to AWS S3 Bucket
+- ***@Post(upload-vehicle-images)***: Upload a single or multiple photos for a vehicle
+- ***@Post(upload-profile-images)***: Upload a single or multiple profile photos
+- ***@Post(find-all-vehicle-images)***: Find all images of a vehicle from the database
+- ***@Post(find-vehicle-image)***: Find a specific image of a vehicle from the database
+- ***@Post(find-profile-images)***: Find all profile images of a user from the database
+- ***@Post(find-profile-image)***: Find a specific profile image of a user from the database
+- ***@Post(delete-images)***: Delete selected image(s)
