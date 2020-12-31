@@ -1,5 +1,5 @@
 ### [MongoDB Atlas (official cloud database)](https://www.mongodb.com/cloud/atlas)
-The application data is stored in **MongoDB Atlas Cluster**
+The application data is stored in a MongoDB Atlas Cluster
 ### [Mongoose ODM](https://mongoosejs.com/)
 The application used the Mongoose ODM to interact with the MongoDB.
 ### [Redis](https://redis.io/)
