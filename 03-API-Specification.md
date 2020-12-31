@@ -14,12 +14,13 @@
 - ***@Post(rental)***: Create a new rental vehicle listing
 - ***@Get(search-rental)***: Search for rentals in a 2, 4, 6, or 8 mile radius from the user's location or a specified address
 - ***@Get(user-rentals)***: Returns all of the logged in user's listed rentals.
-- ***@Post(edit-price)***: Edit the **_id** selected rental's pricing
-- ***@Post(edit-details)***: Edit the details of the **_id** selected rental; e.g. # of seats, color, etc.
+- ***@Post(edit-price)***: Edit a rental's pricing
+- ***@Post(edit-details)***: Edit the details of a rental; e.g. # of seats, color, etc.
 ### Unavailability: Schedule periods of unavailable time for your rental
-- ***@Post(schedule-unavailability)***: Set a period of pickup unavailability for the rental; e.g. [Start] 2021 April 1, 11:30 - [End] 2021 June 15, 18:00
-- ***@Post(update-unavailability)***: Edit the unavailability of the vehicle
-- ***@Post(remove-unavailability)***: Remove scheduled unavailability from a listed rental vehicle
+- ***@Post(schedule-pickup-unavailability)***: Set a period of pickup unavailability for a rental; e.g. [Start] 2021 April 1, 11:30 - [End] 2021 June 15, 18:00
+- ***@Post(reschedule-pickup-unavailability)***: Reschedule a pickup-unavailability period for a rental
+- ***@Post(remove-unavailability)***: Remove a scheduled unavailability period from a rental
+- ***@Get(view-pickup-unavailability)***: Return all of a rental's scheduled pickup unavailability
 ### Images: Upload images to AWS S3 Bucket
 - ***@Post(upload-vehicle-images)***: Upload a single or multiple photos for a vehicle
 - ***@Post(upload-profile-images)***: Upload a single or multiple profile photos
