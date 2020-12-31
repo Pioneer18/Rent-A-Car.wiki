@@ -4,4 +4,3 @@
 - Passport-JWT with HttpOnly Cookies: browser javascript cannot interact with cookies
 - bcrypt & crypto
 - CORS
-- production uses Https
