@@ -1,37 +1,37 @@
-@hapi/joi : ^17.1.0
-@nestjs/common : ^6.0.0
-@nestjs/config : ^0.4.0
-@nestjs/core : ^6.0.0
-@nestjs/jwt : ^7.0.0
-@nestjs/mongoose : ^6.3.1
-@nestjs/passport : ^7.0.0
-@nestjs/platform-express : ^6.0.0
-@nestjs/serve-static : ^2.1.0
-@types/bcrypt : ^3.0.0
-@types/cookie-parser : ^1.4.2
-@types/jest : ^26.0.15
-@types/mongoose : ^5.10.1
-aws-sdk : ^2.635.0
-axios : ^0.19.2
-bcrypt : ^5.0.0
-cache-manager : ^3.4.0
-cache-manager-redis-store : ^2.0.0
-cookie-parser : ^1.4.5
-crypto : ^1.0.1
-dotenv : ^8.2.0
-helmet : ^4.2.0
-jsonwebtoken : ^8.5.1
-luxon : ^1.22.0
-mongoose : ^5.9.1
-multer : ^1.4.2
-multer-s3 : ^2.9.0
-nest-router : ^1.0.9
-nodemailer : ^6.4.16
-nodemailer-smtp-transport : ^2.7.4
-passport : ^0.4.1
-passport-jwt : ^4.0.0
-passport-local : ^1.0.0
-reflect-metadata : ^0.1.12
-rimraf : ^2.6.2
-rxjs : ^6.3.3
-supervisord : ^0.1.0
+- @hapi/joi : ^17.1.0
+- @nestjs/common : ^6.0.0
+- @nestjs/config : ^0.4.0
+- @nestjs/core : ^6.0.0
+- @nestjs/jwt : ^7.0.0
+- @nestjs/mongoose : ^6.3.1
+- @nestjs/passport : ^7.0.0
+- @nestjs/platform-express : ^6.0.0
+- @nestjs/serve-static : ^2.1.0
+- @types/bcrypt : ^3.0.0
+- @types/cookie-parser : ^1.4.2
+- @types/jest : ^26.0.15
+- @types/mongoose : ^5.10.1
+- aws-sdk : ^2.635.0
+- axios : ^0.19.2
+- bcrypt : ^5.0.0
+- cache-manager : ^3.4.0
+- cache-manager-redis-store : ^2.0.0
+- cookie-parser : ^1.4.5
+- crypto : ^1.0.1
+- dotenv : ^8.2.0
+- helmet : ^4.2.0
+- jsonwebtoken : ^8.5.1
+- luxon : ^1.22.0
+- mongoose : ^5.9.1
+- multer : ^1.4.2
+- multer-s3 : ^2.9.0
+- nest-router : ^1.0.9
+- nodemailer : ^6.4.16
+- nodemailer-smtp-transport : ^2.7.4
+- passport : ^0.4.1
+- passport-jwt : ^4.0.0
+- passport-local : ^1.0.0
+- reflect-metadata : ^0.1.12
+- rimraf : ^2.6.2
+- rxjs : ^6.3.3
+- supervisord : ^0.1.0
