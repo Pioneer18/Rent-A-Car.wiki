@@ -1,1 +1,1 @@
-....list the skills demonstrated to creating this applicaiton
+- Application planning
