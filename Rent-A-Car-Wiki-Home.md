@@ -38,9 +38,6 @@
 <font size=3>To upload images to the new rental you've just created, select the **List Your Rentals** request to find your rental's **_id**. Copy the **_id** of the rental you would like to upload images to, and paste it into the **Upload Rental Images**'s **rentalId** param, as seen below. Then, in the body tab of the **Upload Rental Images** request, select the images you wish to upload from your computer's local file system. </font> 
 <br></br>
 
-<font size=3>Next switch to the body of the **Upload Rental Images** request and choose images from your local pc, which is also shown below, then select **Send** to upload your images.</font>
-<br></br>
-
 <img src="https://drive.google.com/uc?export=view&id=1tYF1grDx2454Bq1zSaDPghctN8n0EvLb" alt="Upload Rental Images Gif" >
 <br></br>
 
