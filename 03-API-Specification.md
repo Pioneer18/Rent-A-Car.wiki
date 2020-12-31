@@ -10,13 +10,14 @@
 - ***@Pot(update-user)***: Update a user's account info; e.g. email, username
 - ***@Post(find-user)***: Find a user in the database by email
 - ***@Post(delete-profile)***: Delete a user profile
-### Rental: List and search for rentals in a specified area
+### Rental: Create new rental listings or search for rentals near your location
 - ***@Post(rental)***: Create a new rental vehicle listing
 - ***@Get(search-rental)***: Search for rentals in a 2, 4, 6, or 8 mile radius from the user's location or a specified address
 - ***@Get(user-rentals)***: Returns all of the logged in user's listed rentals.
 - ***@Post(edit-price)***: Edit a rental's pricing
 - ***@Post(edit-details)***: Edit the details of a rental; e.g. # of seats, color, etc.
-### Unavailability: Schedule periods of unavailable time for your rental
+- ***@Post(remove-rental)***: Delete a rental from a user's account
+### Unavailability: Schedule periods of unavailable time for your rentals
 - ***@Post(schedule-pickup-unavailability)***: Set a period of pickup unavailability for a rental; e.g. [Start] 2021 April 1, 11:30 - [End] 2021 June 15, 18:00
 - ***@Post(reschedule-pickup-unavailability)***: Reschedule a pickup-unavailability period for a rental
 - ***@Post(remove-unavailability)***: Remove a scheduled unavailability period from a rental
