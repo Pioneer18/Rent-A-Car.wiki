@@ -1,4 +1,6 @@
 # **Rent-A-Car API**
+**NOTE**: *If gifs or images are not loading, please refresh the page**
+<br></br>
 <font size=3>[Rent-a-car](https://github.com/Pioneer18/Rent-A-Car) is a demonstrative peer-to-peer car rental application. The app is designed to enable users to travel to a new city and easily locate a convenient rental car near their location, or to list their own vehicle for rental. Like other similar car rental applications, Rent-A-Car users may list rental vehicles at their home or near a well traveled public location; e.g. near a Train Station. Users may also manage their profiles, upload images for their rentals, edit rental details, and more. This application was built with the [NestJS](https://nestjs.com) webframework.</font>
 <br></br>
 
